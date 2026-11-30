@@ -1,0 +1,20 @@
+{
+  "logistic_regression": {
+    "roc_auc": 0.7698,
+    "gini": 0.5396,
+    "ks": 0.4221
+  },
+  "xgboost": {
+    "roc_auc": 0.7921,
+    "gini": 0.5843,
+    "ks": 0.4474
+  },
+  "threshold": {
+    "chosen_threshold": 0.155,
+    "expected_cost_at_0.5": 0.7402,
+    "expected_cost_at_chosen": 0.5408,
+    "cost_reduction_pct": 26.9,
+    "assumption": "false negative cost 5.0, false positive cost 1.0"
+  },
+  "test_default_rate": 0.2212
+}
